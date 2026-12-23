@@ -34,8 +34,8 @@ layers:
   - {t: '''', h: LCTRL}
   - Q
   - LEFT SHIFT
-  - INS
-  - LCTRL
+  - LEFT CONTROL
+  - LEFT WIN
   - LALT
   - ENTER
   - {t: SPACE, h: windows_nav}
