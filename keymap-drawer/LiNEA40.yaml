@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: LiNEA40}
 layers:
-  windows:
-  - {t: TAB, h: '4'}
+  windows_layer:
+  - {t: TAB, h: MOUSE}
   - W
   - E
   - R
@@ -39,7 +39,7 @@ layers:
   - LALT
   - ENTER
   - {t: SPACE, h: windows_nav}
-  - {t: ']', h: '7'}
+  - {t: ']', h: WIRELESS}
   - CAPSLOCK
   - '['
   windows_nav:
@@ -83,9 +83,9 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: '2', h: toggle}
-  '2':
-  - {t: TAB, h: '4'}
+  - {t: MAC_DEFAULT, h: toggle}
+  MAC_DEFAULT:
+  - {t: TAB, h: MOUSE}
   - W
   - E
   - R
@@ -122,11 +122,11 @@ layers:
   - LEFT ALT
   - LCTRL
   - ENTER
-  - {t: SPACE, h: '3'}
+  - {t: SPACE, h: MAC_NAV}
   - {t: ▽, type: trans}
   - CAPSLOCK
   - '['
-  '3':
+  MAC_NAV:
   - '0'
   - '1'
   - '2'
@@ -165,10 +165,10 @@ layers:
   - LCTRL
   - \
   - {type: held}
-  - {t: ']', h: '7'}
+  - {t: ']', h: WIRELESS}
   - CAPSLOCK
-  - {t: windows, h: toggle}
-  '4':
+  - {t: windows_layer, h: toggle}
+  MOUSE:
   - {type: held}
   - F1
   - F2
@@ -186,7 +186,7 @@ layers:
   - F8
   - VOLUME DOWN
   - '&mkp LCLK'
-  - {t: TAB, h: '6'}
+  - {t: TAB, h: SCROLL}
   - '&mkp RCLK'
   - ''
   - ''
@@ -210,7 +210,7 @@ layers:
   - {t: ▽, type: trans}
   - ''
   - ''
-  '5':
+  FUNCTION:
   - F1
   - F2
   - F3
@@ -252,7 +252,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  '6':
+  SCROLL:
   - {type: held}
   - Ctl+Gui+LEFT ARROW
   - UP ARROW
@@ -294,7 +294,7 @@ layers:
   - '0'
   - .
   - '?'
-  '7':
+  WIRELESS:
   - {t: BT, h: '0'}
   - {t: BT, h: '1'}
   - {t: BT, h: '2'}
