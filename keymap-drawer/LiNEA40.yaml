@@ -76,9 +76,9 @@ layers:
   - {t: '=', h: LCTRL}
   - ']'
   - '0'
-  - INS
-  - LCTRL
-  - RIGHT ALT
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - \
   - {type: held}
   - {t: ▽, type: trans}
@@ -160,9 +160,9 @@ layers:
   - {t: '=', h: LCTRL}
   - ']'
   - '0'
-  - INS
-  - LEFT WIN
-  - LEFT ALT
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - \
   - {type: held}
   - {t: ']', h: '7'}
