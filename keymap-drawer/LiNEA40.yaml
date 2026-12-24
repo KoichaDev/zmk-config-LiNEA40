@@ -118,9 +118,9 @@ layers:
   - {t: '''', h: LCTRL}
   - Q
   - LEFT SHIFT
-  - LEFT WIN
-  - LEFT ALT
   - LCTRL
+  - LEFT WIN
+  - LALT
   - ENTER
   - {t: SPACE, h: MAC_NAV}
   - {t: ▽, type: trans}
