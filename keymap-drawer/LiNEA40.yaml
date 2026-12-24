@@ -160,9 +160,9 @@ layers:
   - {t: '=', h: LCTRL}
   - ']'
   - '0'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - LEFT WIN
+  - LEFT ALT
+  - LCTRL
   - \
   - {type: held}
   - {t: ']', h: '7'}
