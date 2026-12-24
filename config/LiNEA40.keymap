@@ -127,6 +127,7 @@
         compatible = "zmk,keymap";
 
         windows_layer {
+            display-name = "windows_layer";
             bindings = <
 &mouse_lt 4 TAB   &kp W  &kp E           &kp R             &kp T                                &kp Y             &kp U  &kp I                &kp O         &kp P
 &lt WIN_EXTRA A   &kp S  &kp D           &kp F             &kp G                                &mt LEFT_SHIFT H  &kp J  &kp K                &kp L         &kp SEMICOLON
@@ -136,6 +137,7 @@
         };
 
         windows_nav {
+            display-name = "windows_nav";
             bindings = <
 &kp NUMBER_0     &kp N1             &kp N2        &kp N3        &kp NUBS                            &kp BACKSPACE   &kp DELETE      &kp UP_ARROW    &kp HOME         &kp END
 &kp ESCAPE       &kp NUMBER_4       &kp NUMBER_5  &kp N6        &kp GRAVE                           &kp LEFT_SHIFT  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp BACKSLASH
@@ -147,6 +149,7 @@
         };
 
         MAC_DEFAULT {
+            display-name = "MAC_DEFAULT";
             bindings = <
 &mouse_lt 4 TAB   &kp W  &kp E           &kp R         &kp T                                 &kp Y             &kp U  &kp I      &kp O         &kp P
 &lt MAC_EXTRA A   &kp S  &kp D           &kp F         &kp G                                 &mt LEFT_SHIFT H  &kp J  &kp K      &kp L         &kp SEMICOLON
@@ -156,6 +159,7 @@
         };
 
         MAC_NAV {
+            display-name = "MAC_NAV";
             bindings = <
 &kp NUMBER_0     &kp N1             &kp N2        &kp N3        &kp GRAVE                                   &kp BACKSPACE   &kp RG(BACKSPACE)  &kp UP_ARROW         &kp HOME         &kp END
 &kp ESCAPE       &kp NUMBER_4       &kp NUMBER_5  &kp N6        &kp RIGHT_BRACKET                           &kp LEFT_SHIFT  &kp LEFT_ARROW     &kp DOWN_ARROW       &kp RIGHT_ARROW  &kp NUBS
@@ -167,6 +171,7 @@
         };
 
         MOUSE {
+            display-name = "MOUSE";
             bindings = <
 &none  &kp F1   &kp F2   &kp F3   &kp F4                                     &kp C_VOLUME_UP    &none      &mkp MCLK  &kp LC(Z)  &kp LC(Y)
 &none  &kp F5   &kp F6   &kp F7   &kp F8                                     &kp C_VOLUME_DOWN  &mkp LCLK  &lt 6 TAB  &mkp RCLK  &none
@@ -176,6 +181,7 @@
         };
 
         FUNCTION {
+            display-name = "FUNCTION";
             bindings = <
 &kp F1  &kp F2  &kp F3  &kp F4   &kp F5                     &trans      &trans  &kp LA(PRINTSCREEN)  &trans  &kp LC(LA(DELETE))
 &kp F6  &kp F7  &kp F8  &kp F9   &kp F10                    &trans      &trans  &kp LS(LG(S))        &trans  &kp LC(LS(ESCAPE))
@@ -187,6 +193,7 @@
         };
 
         SCROLL {
+            display-name = "SCROLL";
             bindings = <
 &trans    &kp LC(LG(LEFT_ARROW))  &kp UP_ARROW  &kp LC(LG(RIGHT_ARROW))  &trans                    &kp KP_MULTIPLY  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp KP_PLUS
 &trans    &kp LEFT_ARROW          &kp DOWN      &kp RIGHT_ARROW          &trans                    &kp KP_SLASH     &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp KP_MINUS
@@ -198,6 +205,7 @@
         };
 
         WIRELESS {
+            display-name = "WIRELESS";
             bindings = <
 &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4                         &bt BT_SEL 0    &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
 &trans        &trans        &trans        &trans        &trans                               &trans          &trans        &trans        &trans        &trans
@@ -209,6 +217,7 @@
         };
 
         win_extra {
+            display-name = "win_extra";
             bindings = <
 &trans  &trans  &trans  &trans   &trans                          &trans        &trans  &trans  &kp LC(Z)  &kp LC(Y)
 &trans  &trans  &trans  &trans   &trans                          &trans        &trans  &trans  &kp L      &trans
@@ -220,6 +229,7 @@
         };
 
         mac_extra {
+            display-name = "mac_extra";
             bindings = <
 &trans  &trans  &trans  &trans   &trans                    &trans  &trans  &trans  &kp LG(Z)  &kp LG(LS(Z))
 &trans  &trans  &trans  &trans   &trans                    &trans  &trans  &trans  &trans     &trans
